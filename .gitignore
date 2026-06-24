@@ -1,0 +1,11 @@
+# Python háttérfájlok
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite adatbázis fájl (HAGYJA ITTHON!)
+*.db
+*.sqlite3
+
+# PyCharm saját beállításai
+.idea/
